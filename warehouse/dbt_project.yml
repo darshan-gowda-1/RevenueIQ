@@ -1,0 +1,7 @@
+name: revenueiq
+version: 1.0.0
+config-version: 2
+profile: revenueiq
+models:
+  revenueiq:
+    +materialized: table

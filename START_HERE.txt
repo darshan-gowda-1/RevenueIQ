@@ -1,0 +1,13 @@
+RevenueIQ
+=========
+
+1. Extract the whole archive.
+2. Open RevenueIQ.html in Chrome or Edge to use the project immediately.
+3. Try the Budget planner. A $100 budget at $0.05 per email permits 2,000 sends.
+4. Open docs/Executive_Brief.pdf and docs/Walkthrough.mp4 for the findings.
+5. Open README.md for Python, SQL, Power BI and Excel instructions.
+
+Windows users with Python 3.12 can launch FastAPI and Streamlit with run-local.bat.
+The optional installer needs internet access. The HTML dashboard works offline.
+
+For job applications, see docs/Portfolio.md. Review the study before presenting.

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "000000000000000000d8",
+  "position": {
+    "x": 645,
+    "y": 460,
+    "width": 615,
+    "height": 280,
+    "z": 6,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trial"
+                    }
+                  },
+                  "Property": "Channel"
+                }
+              },
+              "queryRef": "Trial.Channel",
+              "nativeQueryRef": "Channel"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trial"
+                    }
+                  },
+                  "Property": "Spend per buyer"
+                }
+              },
+              "queryRef": "Trial.Spend per buyer",
+              "nativeQueryRef": "Spend per buyer"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

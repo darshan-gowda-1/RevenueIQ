@@ -1,0 +1,6 @@
+QUERY PLAN
+Index Only Scan using buyers_ix on fact_campaign_outcome  (cost=0.28..39.11 rows=589 width=4) (actual time=0.310..0.999 rows=578 loops=1)
+  Heap Fetches: 1156
+  Buffers: shared hit=1160
+Planning Time: 0.070 ms
+Execution Time: 1.033 ms

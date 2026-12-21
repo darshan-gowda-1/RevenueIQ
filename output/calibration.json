@@ -1,0 +1,17 @@
+{
+  "intercept":-0.190519771,
+  "slope":0.9276410892,
+  "features":[
+    "recency",
+    "history",
+    "mens",
+    "womens",
+    "newbie",
+    "channel_Multichannel",
+    "channel_Phone",
+    "channel_Web",
+    "area_Rural",
+    "area_Suburban",
+    "area_Urban"
+  ]
+}

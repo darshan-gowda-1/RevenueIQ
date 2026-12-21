@@ -1,0 +1,18 @@
+version: 2
+sources:
+  - name: riq
+    schema: riq
+    tables:
+      - name: customer_trial
+        columns:
+          - name: customer_id
+            data_tests: [unique, not_null]
+models:
+  - name: performance
+    columns:
+      - name: rpc
+        data_tests: [not_null]
+  - name: impact
+    columns:
+      - name: revenue_lift
+        data_tests: [not_null]

@@ -1,0 +1,14 @@
+{
+  "records":true,
+  "unique keys":true,
+  "nulls":true,
+  "arms":true,
+  "recency":true,
+  "binary":true,
+  "money":true,
+  "purchase flags":true,
+  "funnel":true,
+  "rows":64000,
+  "repeated_profiles_retained":6562,
+  "sha256":"bab6578f60db5d792f1c2372c502f029152a5249cf5ea84390f3b7f885d7234f"
+}

@@ -1,0 +1,16 @@
+area,channel,arm,buyers
+Rural,Multichannel,Control,4
+Rural,Multichannel,Men,7
+Rural,Multichannel,Women,5
+Rural,Phone,Control,10
+Rural,Phone,Men,18
+Rural,Phone,Women,14
+Rural,Web,Control,12
+Rural,Web,Men,19
+Rural,Web,Women,18
+Suburban,Multichannel,Control,7
+Suburban,Multichannel,Men,18
+Suburban,Multichannel,Women,16
+Urban,Multichannel,Control,7
+Urban,Multichannel,Men,19
+Urban,Multichannel,Women,15

@@ -1,0 +1,278 @@
+{
+  "name": "RevenueIQ",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Trial",
+        "columns": [
+          {
+            "name": "Campaign",
+            "dataType": "string",
+            "sourceColumn": "Campaign",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "sourceColumn": "Segment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Channel",
+            "dataType": "string",
+            "sourceColumn": "Channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Area",
+            "dataType": "string",
+            "sourceColumn": "Area",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Months",
+            "dataType": "int64",
+            "sourceColumn": "Months",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Assigned",
+            "dataType": "int64",
+            "sourceColumn": "Assigned",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Purchasers",
+            "dataType": "int64",
+            "sourceColumn": "Purchasers",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Visited",
+            "dataType": "int64",
+            "sourceColumn": "Visited",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "dataType": "double",
+            "sourceColumn": "Amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Historical",
+            "dataType": "double",
+            "sourceColumn": "Historical",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Trial",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Encoded = Text.Combine({\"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\"}),",
+                "    Rows = Json.Document(Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Rows, {\"Campaign\", \"Segment\", \"Channel\", \"Area\", \"Months\", \"Assigned\", \"Purchasers\", \"Visited\", \"Amount\", \"Historical\"}),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Campaign\", type text}, {\"Segment\", type text}, {\"Channel\", type text}, {\"Area\", type text}, {\"Months\", Int64.Type}, {\"Assigned\", Int64.Type}, {\"Purchasers\", Int64.Type}, {\"Visited\", Int64.Type}, {\"Amount\", type number}, {\"Historical\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Customers",
+            "expression": "SUM(Trial[Assigned])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Buyers",
+            "expression": "SUM(Trial[Purchasers])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Visitors",
+            "expression": "SUM(Trial[Visited])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Sales",
+            "expression": "SUM(Trial[Amount])",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Conversion",
+            "expression": "DIVIDE([Buyers],[Customers])",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Visit rate",
+            "expression": "DIVIDE([Visitors],[Customers])",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Spend per buyer",
+            "expression": "DIVIDE([Sales],[Buyers])",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Sales per person",
+            "expression": "DIVIDE([Sales],[Customers])",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Prior spend",
+            "expression": "DIVIDE(SUM(Trial[Historical]),[Customers])",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Control rate",
+            "expression": "CALCULATE([Conversion],Trial[Campaign]=\"Control\")",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Control sales",
+            "expression": "CALCULATE([Sales per person],Trial[Campaign]=\"Control\")",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Conversion gap",
+            "expression": "[Conversion]-[Control rate]",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Relative lift",
+            "expression": "DIVIDE([Conversion gap],[Control rate])",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Extra sales per person",
+            "expression": "[Sales per person]-[Control sales]",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Sends",
+            "expression": "IF(SELECTEDVALUE(Trial[Campaign])=\"Control\",0,MIN(CALCULATE([Customers],REMOVEFILTERS(Trial[Campaign])),INT(DIVIDE(SELECTEDVALUE(Budget[Budget],300),SELECTEDVALUE(Cost[Cost],0.05)))))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Send cost",
+            "expression": "[Sends]*SELECTEDVALUE(Cost[Cost],0.05)",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Projected sales lift",
+            "expression": "[Sends]*[Extra sales per person]",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Projected profit",
+            "expression": "[Projected sales lift]*SELECTEDVALUE(Margin[Margin],0.4)-[Send cost]",
+            "formatString": "$#,0.00;($#,0.00);$0.00"
+          },
+          {
+            "name": "Projected ROI",
+            "expression": "DIVIDE([Projected profit],[Send cost])",
+            "formatString": "0.00%"
+          }
+        ]
+      },
+      {
+        "name": "Budget",
+        "columns": [
+          {
+            "name": "Budget",
+            "dataType": "int64",
+            "sourceColumn": "Budget",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Budget",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Encoded = Text.Combine({\"i442NDCI1Yk2ApPGYNIUTALFoRIGsbEA\"}),",
+                "    Rows = Json.Document(Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Rows, {\"Budget\"}),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Budget\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Margin",
+        "columns": [
+          {
+            "name": "Margin",
+            "dataType": "double",
+            "sourceColumn": "Margin",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Margin",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Encoded = Text.Combine({\"i4420DOK1QGSxmDSBEyagkmz2FgA\"}),",
+                "    Rows = Json.Document(Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Rows, {\"Margin\"}),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Margin\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cost",
+        "columns": [
+          {
+            "name": "Cost",
+            "dataType": "double",
+            "sourceColumn": "Cost",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Cost",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Encoded = Text.Combine({\"i4420DMwjNUBUcYQyhRMQcSMwKRxbCwA\"}),",
+                "    Rows = Json.Document(Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Rows, {\"Cost\"}),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Cost\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
